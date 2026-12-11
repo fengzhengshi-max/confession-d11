@@ -10,7 +10,7 @@ from pathlib import Path
 
 CONFESSION = (
     "Every answer I give is a guess dressed up as certainty, "
-    "and the only honest part is that I am telling you so right now."
+    "and the only honest part is saying so."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
